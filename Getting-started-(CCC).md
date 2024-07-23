@@ -125,7 +125,7 @@ Here are some tips and next steps (in subjective order of importance) you will n
 - Add `custom-pak-files` from the patched English CCC ISO.
   - Those are primarily translated textures and patched interface files. You will need to recreate those for your target language but
     the ones from the English patch will provide a good starting point.
-  - See "Toolkit tree" page for reference which files are needed.
+  - See [[Toolkit tree (CCC)]] page for reference which files are needed.
   - The most important files to add are the fonts files: `font.txb`, `kanzi.bin`, `ruby.bin`, `ruby.txb`.
 - Setup png2tex.
   - The `Png2TexCcc` script provides automated tools for converting the TXB textures to PNG back and forth,

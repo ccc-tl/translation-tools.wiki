@@ -1,6 +1,3 @@
-Getting started (CCC)
----------------------
-
 This guide will help you do the initial setup for building the CCC patch.
 It's assumed you're running Windows. It's possible to fully build the patch on other OSes but it's not covered by this guide.
 

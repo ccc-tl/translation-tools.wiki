@@ -70,7 +70,6 @@ After adding those files tree listing of the `TMP` directory should look like th
 │       └───(remaining Japanese ISO files)
 │               
 ├───toolkit-template
-│   │               
 │   └───extra
 │       └───(remaining template files)
 │                   

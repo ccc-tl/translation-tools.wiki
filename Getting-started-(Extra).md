@@ -21,8 +21,8 @@ Required tools:
 
 Required files:
 
-- Retail Extra Japanese ISO.
-- Retail Extra English ISO.
+- Extracted retail Extra Japanese ISO.
+- Extracted retail Extra English ISO.
 - **Decrypted** EBOOT.BIN file from the English ISO (located `PSP_GAME/SYSDIR/EBOOT.BIN`).
 - `fine.exe` from the English patcher (located `res/patch/fine.exe`).
   - You can also build it from [sources](https://github.com/ccc-tl/fine/tree/fate).

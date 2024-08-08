@@ -112,4 +112,4 @@ If the first build succeeds you can delete files from the `TMP` directory, they 
 
 # Next steps
 
-See next steps in the [Getting started (CCC)] guide as the same points apply.
+See next steps in the [Getting started (CCC)](https://github.com/ccc-tl/translation-tools/wiki/Getting-started-%28CCC%29#next-steps) guide as the same points apply.

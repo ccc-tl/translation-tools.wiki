@@ -79,14 +79,25 @@ File listing for '_Extra Toolkit'
 │       │       script-japanese.txt
 │       │       script-notes.txt
 │       │       script-portrait.txt
+│       │       script-translation-orig.txt
 │       │       script-translation.txt
-│       │
+│       │       
+│       ├───day
+│       │       entries.json
+│       │       script-audio.txt
+│       │       script-japanese.txt
+│       │       script-notes.txt
+│       │       script-portrait.txt
+│       │       script-translation-orig.txt
+│       │       script-translation.txt
+│       │      
 │       ├───misc
 │       │       entries.json
 │       │       script-audio.txt
 │       │       script-japanese.txt
 │       │       script-notes.txt
 │       │       script-portrait.txt
+│       │       script-translation-orig.txt
 │       │       script-translation.txt
 │       │       toc.txt
 │       │       

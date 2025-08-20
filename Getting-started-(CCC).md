@@ -87,7 +87,7 @@ Now run `CccSetupStep2.kt` script.
 
 This script will convert toolkit template into an actually usable toolkit files.
 It will print `Done` when completed. If it fails delete `%FE_PROJECT_BASE%/Fate/_CCC Toolkit` directory,
-fix the issue and try run it again.
+fix the issue and try to run it again.
 
 # First build
 

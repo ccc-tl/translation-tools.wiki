@@ -7,7 +7,7 @@ Required tools:
 
 - JDK
   - Any modern version should work, to avoid issues just install
-    [Temurin 11 x64](https://adoptium.net/temurin/releases/?version=11&os=windows&arch=x64&package=jdk).
+    [Temurin 21 x64](https://adoptium.net/temurin/releases/?version=21&os=windows&arch=x64&package=jdk).
 - IntelliJ IDEA
   - Free community version is fine.
 - Homebrew PSP SDK
